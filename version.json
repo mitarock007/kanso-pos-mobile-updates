@@ -1,6 +1,6 @@
 {
- "version": "0.11.4",
- "notes": "كاميرا الباركود داخل الصفحة تحت البحث ولا تغطي المنتجات (مع APK). البيع مثل Kanso POS: ما في السلة ينقص من المخزون المعروض، ولا يمكن بيع أكثر من الموجود. وإصلاح ألوان صفحة الكمبيوتر",
+ "version": "0.11.5",
+ "notes": "السلع التالفة: تخرج من المخزون ثم استبدال أو رصيد من المورد أو خسارة. وصفحة حركة المخزون. والضمان يظهر في سلة البيع. وتصحيح أخطاء في المخزون والإرجاع",
  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.11.4.apk",
  "apk": {
   "version": "0.11.4",
@@ -8,12 +8,12 @@
   "size": 63987904
  },
  "code": {
-  "version": "0.11.4",
+  "version": "0.11.5",
   "native": 1,
   "python": "3.14",
-  "size": 655497,
-  "sha256": "a1586398b25309402d4c77746af54c0be76ef738be6dbf66031a832c319de8bf",
-  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.11.4.zip",
-  "sig": "4ed1008f84da010afdf0d0f885524428ec2303d75f584ddea6d09b36a5b382187e577e719516e5e965b8553ef304ec5f96d373f0c383ec2be84964021824e1acced633e46cb29d7cf7f498da6c9b049d2683d53f0139474864f5cc984cee433226c41677fe9aa5c34e3472d5d2c86039566714d35b5126865e7878183f369197e5ff267ea1355b09a17aaa5e7d17000e00a8931ad9e4f9aae6bb679cb54f4368ec7fac2060be70d7ff2c86a23aa44a8f78d190198e7d13a2ac990f98512e5b40ee28e71deea7fefde1c51076ded2151b9512216f22bc68d87cf1e0acc5ebbd8000dddedc479124a26f25019936316dadb56443d0bcb195a600b636ddbd7f2a3d69766c01de89567755b48db08f039fddcd1d3a5d3f0fc61b491afc2daa8daace9abfc29522bc9eb4760e675611455fe9f62208ffff7524dcee2c88ef65eb677c8f62db447b158a70057955786c586f1d50a4847d011a14339c5125b625ee6c78155721f737163d9e039481a4b6692dee21cfdc428cab95fedbdd7baa472e576a"
+  "size": 703241,
+  "sha256": "9b10b118d8ad8b2c0578728c63e4ca9f43e71413394eca68cf4d57d187986587",
+  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.11.5.zip",
+  "sig": "266ee77abf6db46698e95d94a1d2f301b1760a4db0313993516959d0ef7acce7e2690f10a9a5c812033bfbd76959767a375bfb4c1c6c73311c5589d50ea75849ba49aacdf64b6a9deffee05a8e786b2028a1342da09ddec6f14aaa8bfa6ee1cd4379605365c2e669a7fe079b85a90589c6f9bb6ca6d05a4d3532890c4b58b244271ea9824150a4390763f5e663332df0bacf8ea1bcc62891b8f6e14398d8c008ae7eb7d762fa1e628f493764436be1294d93b0f13a2d7ca68c1bae6e290d766e71c53f5e415b53c8a011c3c37a303cb2f56c3462ede0ff950dd072ef2a3f175943fffd95661ba3ec1320b96ccb908ea1941aceb039f8bab6fac0e2cea48a217f6dcd5b72d4d23b3555f4634d23a88d940256cfe32c4f3d79e7b13ff77e38295884fc4eac0975f1ee3b2650e67c0dc7234c4dc8dce5912dd37a0a4a3b72a6140f4e962ce1472674b9077019203d555a12407677168576ecf914cc035941dbe00323bcb792a3853a986cdb7aa4283b353c631ff54eae71cf21791d2f644acb3adf"
  }
 }
