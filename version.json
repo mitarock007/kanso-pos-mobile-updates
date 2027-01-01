@@ -1,14 +1,19 @@
 {
- "version": "0.11.2",
- "notes": "جديد: قسم الضمان في المبيعات: كل السلع المباعة بالضمان وكم بقي لها، مع البحث بالزبون أو IMEI",
- "url": "",
+ "version": "0.11.3",
+ "notes": "التحديثات تصل أسرع: بحث كل ساعة، وإعادة المحاولة وحدها. والتطبيق الجديد (APK) يُحمّل من داخل البرنامج",
+ "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.11.3.apk",
+ "apk": {
+  "version": "0.11.3",
+  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.11.3.apk",
+  "size": 63960664
+ },
  "code": {
-  "version": "0.11.2",
+  "version": "0.11.3",
   "native": 1,
   "python": "3.14",
-  "size": 642090,
-  "sha256": "4ec76f0c4b55973f79cdc120f1cdbb0db51d76850e390e5410d2b76f854938bf",
-  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.11.2.zip",
-  "sig": "6e4bca666e9c8a79661f6103684decd6c68b059ce8a6be47759a89b831e4170c348d40e291f016de124b8bee870d704ef743cafdff607d4725666492615f8ca2fe656b8469a7c43fe5c64fec5bf9647c1639bf6bf104b485ce17edd2658dde3cab3611fba15a0c900874a71488cd8d49d2d15eac29263dd3503cbd291490a30a6c99fa1608738f1cb47ca40aee397477292bfadd563706eb0c3d958145f39b3fa385a039ea8033479cb6f5bc5f1fabd284865e5f9d8960d9aebc4e57fb71906ad9106cdbaa887b1fdd6862d135f3db57beffa80fdc0a14843f268e42cc45f84c0a6a1b02d14f564ecc827b5db739ec742e351b54dce1aa949a8a69403133cbbebf64bd6ed54a42065fdb26d4eff8db2777ab73cefa7724a978cc06c3f0d5ea6eda95eeedf4e0759b8fe41d1cc0d81787f39be037b2fbfa968d94893fd9c8e9a2b434809a0bdb544721d380141cf2fdd46209b303a63df21e5d6ef73d004cedf93584091ea7f57e7169749004fef33c617130e8ea7bd3aed4195f31b6768e429"
+  "size": 644611,
+  "sha256": "d5f2ff6314c5371672e9477df714ff70146981114206cebf22f028b179be71cb",
+  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.11.3.zip",
+  "sig": "1c2474eff41373d1e95a450499dd3a9e5a3efb2ff1fd9d15bb299f48c78e5f1991e6e8d36b94ff8268f6468eba8252ff4d8f474ed259c0aec70c5a072a905371712c90ba504b22b74a02d9f8282e21a32ef0f73a09072d7ccc5272dfdfb7b5052f6f9d3e63d901e46ab2bebc3e9c13f38ce97a042fdcef7d9d76b006389881a69ca4d2424afe1850efeab5ddcbb126f1e47fd1ebe9069de19b164ed6067dde54a3b1feee2e15d742d95368332c19e72ce92cf63120678e7fdba9fb4428662747219a594e740db71b26b6e25f8b3425111085ab2d4cba968e1b5166d6a578e374bce6361edf20a4ecb3ffde2154291acb902ab1b821ae1eb288adee3222948b81f6c30a8656a9d99bfb6d32f4dfa90b9d3cefeb9ba7a8db2dce8588e81b1f57328160ff751a801a06893a51a0bcdefe8fcc7d3e927194a149c419bb6086301389d06c2da92a41715983cb893aeca38265a38ce7a8253b2625451983fee684f66b5f528874c2aabb128fd910c2d733af9b96b6f6ad43a8c451be5a37fa5c8414b4"
  }
 }
