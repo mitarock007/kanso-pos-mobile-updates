@@ -1,6 +1,6 @@
 {
- "version": "0.11.7",
- "notes": "الورقة تُطبع كاملة إلى آخر سطر، ورسالة «تمت الطباعة» تظهر داخل النافذة.",
+ "version": "0.13.0",
+ "notes": "وصل بيع مثل Kanso POS، وتعديل وصل الاستلام بعد الحفظ، وتعديل وصل 80 مم",
  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.11.6.apk",
  "apk": {
   "version": "0.11.6",
@@ -8,12 +8,12 @@
   "size": 64045120
  },
  "code": {
-  "version": "0.11.7",
+  "version": "0.13.0",
   "native": 1,
   "python": "3.14",
-  "size": 715689,
-  "sha256": "1474c9c0118533f9356b4efd5de538732d002dbddbf256b5a0e89e5cee1bbb0b",
-  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.11.7.zip",
-  "sig": "5c6e1045f00f14ac0f8fe2d7d85383ce9cf5b1a50ade0205a856e305ad13387e6ad52409b637f20d5a6a9d72e29d6dfd119e86b02f1bc928766b19bcc2547f4b74f377a6077bae6a4660c25eabb695e5aa4253feb0645fffb0503e484298c97fd6db77553e7fc908b05ebf3bcd8f3b456c07a11cb0f0ef364824f9ce506af11dc817872870e8aeb5e3bcb961910eceb37d29e9d525b65e6113ef47cca31dcff9d3486616fa48b505e79a7b2c17ad696ded3428371f3a07eee99f67622a9aa29078a2e2b9e063f0e3cccee42172f3115e3271119099935fc1f4eed385d2960cbee89d487847955a8e6f486452dc6e9c4a654c521b04f56452190791d2d48b537ce8ec48ac7377d365741798e9b0b05af4d6edb97baeb15dfdb2484a1491170f9bce7d157ce71877245392a0e99a5818ecd2d6ae530537e61bdd4ab583693b5b51d51eae3b838b565d1ac46add0b0c5734ed2cd5c7ae41fc3c26057610d154dd60489c0e8b6d402823be68c1b4c2099d1a16110e77102230c526d4046e7d8dc006"
+  "size": 785741,
+  "sha256": "10faf828996356e9c17c1d1fe613f5ca067af10b7ce3d049df2d0866e5e4e1f5",
+  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.13.0.zip",
+  "sig": "58ce733b7c085e91f31b880b2c7219bc1709de23082f5fc4c932c50dea9cf82e30a41715270ccbbe4332fc44c7b60d9269ad860fd644805d262da536546819abee78656534c405d5ad34ec22ee073f1853eae35403de1f12be0e901fff307e437ac1314aad4977c3ba44c17c88fd10265889a1f637e3d8c2dbfcc745dec56bdc42d55542d8c455b5104e76cc75d69ce0ac812d6a5641667e988e544dc1096002d16a925ea9fa9db1148dde5ba9f471fca7d3b773f4fbed6945e4488aca482631bc2bbf802aace473bbcef4507db8b65dca850aebb9aa5fb41e88e695d5e9265e80f85e490a6b78810e9ad456500fcff91429746dcf5170ce8c03e6713525c8a7bd0457c3aeec4ec739667295419e557a68f993314ecd5a16a01282d2f05190903d667c957333f6aad166f69abda5b28c070ae4bafef3868745cecea1195b6af0136bea5753ffcd8f8b2c82f5ea8bbe0e330741cac02909bb2ed69d719d938b8a70f8b82ca49dbfd586488f130a869eb56745397ea6476cca3971aa8a79682eed"
  }
 }
