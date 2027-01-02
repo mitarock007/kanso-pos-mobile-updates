@@ -1,6 +1,6 @@
 {
- "version": "0.11.6",
- "notes": "إصلاح الطباعة: الطابعة لا تتعطل بسبب تطبيق آخر، وعند أي مشكلة يظهر السبب مع زر إعادة المحاولة. طابعات Wi-Fi وقص الورق. كشف الحساب أوضح.",
+ "version": "0.11.7",
+ "notes": "الورقة تُطبع كاملة إلى آخر سطر، ورسالة «تمت الطباعة» تظهر داخل النافذة.",
  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.11.6.apk",
  "apk": {
   "version": "0.11.6",
@@ -8,12 +8,12 @@
   "size": 64045120
  },
  "code": {
-  "version": "0.11.6",
+  "version": "0.11.7",
   "native": 1,
   "python": "3.14",
-  "size": 712769,
-  "sha256": "5c3c7301848de9dd7677d82e0ec897b75918548d98b83da460fb12bf7cc639c3",
-  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.11.6.zip",
-  "sig": "238b813b13593540ee8fa032cd83ca5efff77d5219f439f05b04d3b13bf5f35bbb36c878c65f3bfee992c83ad122fd4e744ba54a6bea412a449e7edf13c2c5bd622506ac04bab1d5781c20d9f273489e954da276f8d730e47c559c45ce7fbebbf7953cb61057b3265979d36e09b9b8d649cf42d6382d3e75f3d7efc71cd5fa85621d5319bdc98dcc68f781ec048746f971598620c02213c3922b768e29ccdf5ce059b3b28ad57324a6ab4e57a63700a377abba28d52fc7329adf884f804262951cb510e3288fb23dec54d5cbfccefa3811890834f402d7409a92f062792f416ae85744712f210fce5e34fb5570ed756756fcd009ee7bb1d452bba3752b6c5cbfd2d05a2f519f172b3a473ddd3b9114ca29a57dbe229ac0933dfdb1d7652f305931859be54262ad43e26a8487a3fb89e9bb5f7d032951de2c027b249dbc54cf044b5b9022760939ae32c59a1fd1b5cc5623f0148c9a3dc23105a96b8e7f2f2565348d2e14781ea2962dc8fc4a8ce46a95883f7205d3fa68c5b0018bcbc0803667"
+  "size": 715689,
+  "sha256": "1474c9c0118533f9356b4efd5de538732d002dbddbf256b5a0e89e5cee1bbb0b",
+  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.11.7.zip",
+  "sig": "5c6e1045f00f14ac0f8fe2d7d85383ce9cf5b1a50ade0205a856e305ad13387e6ad52409b637f20d5a6a9d72e29d6dfd119e86b02f1bc928766b19bcc2547f4b74f377a6077bae6a4660c25eabb695e5aa4253feb0645fffb0503e484298c97fd6db77553e7fc908b05ebf3bcd8f3b456c07a11cb0f0ef364824f9ce506af11dc817872870e8aeb5e3bcb961910eceb37d29e9d525b65e6113ef47cca31dcff9d3486616fa48b505e79a7b2c17ad696ded3428371f3a07eee99f67622a9aa29078a2e2b9e063f0e3cccee42172f3115e3271119099935fc1f4eed385d2960cbee89d487847955a8e6f486452dc6e9c4a654c521b04f56452190791d2d48b537ce8ec48ac7377d365741798e9b0b05af4d6edb97baeb15dfdb2484a1491170f9bce7d157ce71877245392a0e99a5818ecd2d6ae530537e61bdd4ab583693b5b51d51eae3b838b565d1ac46add0b0c5734ed2cd5c7ae41fc3c26057610d154dd60489c0e8b6d402823be68c1b4c2099d1a16110e77102230c526d4046e7d8dc006"
  }
 }
