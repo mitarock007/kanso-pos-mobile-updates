@@ -1,19 +1,19 @@
 {
- "version": "0.13.1",
- "notes": "كل إعدادات الطباعة في صفحة واحدة، وطابعة خاصة بملصقات الباركود",
- "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.11.6.apk",
+ "version": "0.14.0",
+ "notes": "تفعيل البرنامج: 15 يوماً للتجربة ثم رمز من البائع، وصفحة معلومات المحل عند أول تشغيل. بياناتك تبقى كما هي",
+ "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.14.0.apk",
  "apk": {
-  "version": "0.11.6",
-  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.11.6.apk",
-  "size": 64045120
+  "version": "0.14.0",
+  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/apk/kanso_pos_0.14.0.apk",
+  "size": 64153964
  },
  "code": {
-  "version": "0.13.1",
-  "native": 1,
+  "version": "0.14.0",
+  "native": 2,
   "python": "3.14",
-  "size": 789153,
-  "sha256": "e5f57f40823d8cc64455dcb390c2571e5cb22f77bdc5ab594a0ff52e6f94ffb5",
-  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.13.1.zip",
-  "sig": "658b944bb86763cf2105b72cf3daee18cef3ab7ea324e1c8709b8377b34160504d397880184558d19748e4c14d0eb7d25e236fa13d7fae5877b405307949b21a41a24b40b2354abcd7b1403192e2847f381568fa28d0b272df2dec3c2045300a707672b0d22f60ea06232ef552e89bbf97d7557606ae048a6f50405152180e9db248b4de3bffb8ccad8b5729b70189493b8b804c64cfeba12a952e9e82b07582a83e84982640ac5ec478731b7b074c3096111c3c15248bceb28f87b68a210c4fba44ed73834c74de7aa42017a7d50b842f1e42a4d836c1420d8c4229ece511c86c8e521e6f52218e70451da17d1ac7a4513657214a81c2bf1388092020884a73570e797d9a362263e44f70468dff9855d65045b084cb68085d9117be3590b9dcf518d9ee9223b5ff9b0499eeb2558827e0d39798fb5dc8cc67cbc100d9ce943b120e5e312e4a9b08ae65e167a7540e1d2ab9e76723c8631595a322704ed2a661f03524d9cf208b535c8f6a4ebee430822661f6ebd9e2d8700afbaa8de75963ac"
+  "size": 822983,
+  "sha256": "20c5de0ca5273bb1e41e80faa2ce4ba37e5cdc0998466100d685950577e31ba0",
+  "url": "https://raw.githubusercontent.com/mitarock007/kanso-pos-mobile-updates/main/code/kanso_0.14.0.zip",
+  "sig": "771a49829aaa9aa966868e4bc0880fd95ca6953397e50335dff941e2d44d57ff89d721ce8e1deb70e21abb354dfc39eb8b307b49e2c4e9a936391c954fd5c7384da7f679f88268875d89ed0699e99dc5a7f02c065744c392725353fc9d55349432014e0988e85969989b68334f5d1f41e6c91bf6582a0d34f0cceb0270fb6a04ee6bad9413dc842d386a3f20079709750aa43550d23776aebc95a8bf7a31bf525c525746037f7cd6707c3eebabb2f1dd3309f634e794fe524fb2ec4d58ae4cdafd601ce349836f6164266a294e3dc38e2c3419f823380803ea517a1ba81a05b78b8a43536fc7f2a240a0a02001312e7a750de1d65485a0901142e4810812f1abe21fdd623a51ad4f2b431b3f10ec474fe3cf86e61415e93109445d55ae0c4a3be53345cf69d72fad302dae0983655c3790dfe0001e5d75c9e7b7bddc20e7f983015af183cd00c1ea8fdbefe5b280b5e7313630101628cd7de7d9b5166a15177f2987ad7e7e599dd901dafa7d0df9dbebfbe8873e02eb11256b9122d5d5b709f2"
  }
 }
